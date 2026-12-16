@@ -61,7 +61,7 @@ When the Gas Interceptor hardware is detected, sunnypilot sets `alphaLongitudina
 
 When enabled, the Gas Interceptor also enables stop-and-go capability (automatic resume from a full stop).
 
-See the [Gas Interceptor (comma Pedal)](../../how-to/gas-interceptor.md) guide for details.
+See the [Gas Interceptor (comma Pedal)](../../technical/gas-interceptor.md) guide for details.
 
 ---
 

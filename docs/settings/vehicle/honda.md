@@ -17,7 +17,7 @@ Honda and Acura vehicles that use a Gas Interceptor (commonly known as comma Ped
 !!! info "Platform Restriction"
     The Gas Interceptor is only supported on non-Bosch Honda/Acura platforms. Bosch-equipped vehicles skip Gas Interceptor detection entirely.
 
-See the [Gas Interceptor (comma Pedal)](../../how-to/gas-interceptor.md) guide for details.
+See the [Gas Interceptor (comma Pedal)](../../technical/gas-interceptor.md) guide for details.
 
 ---
 
