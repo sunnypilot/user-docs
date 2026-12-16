@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from nav_parser import NavEntry, parse, parse_all, _flatten_nav
 
-ZENSICAL_TOML = Path(__file__).resolve().parent.parent.parent / "zensical.toml"
+ZENSICAL_TOML = Path(__file__).resolve().parents[1] / "zensical.toml"
 
 
 # ---------------------------------------------------------------------------
@@ -153,9 +153,7 @@ nav = [
 
 def test_parse_real_zensical():
   """Parse the actual zensical.toml and verify structure."""
-  if not ZENSICAL_TOML.exists():
-    print("  SKIP: parse_real_zensical (zensical.toml not found)")
-    return
+  assert ZENSICAL_TOML.is_file(), f"Expected site config at {ZENSICAL_TOML}"
 
   all_entries = parse_all(ZENSICAL_TOML)
   filtered_entries = parse(ZENSICAL_TOML)
