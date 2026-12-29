@@ -38,7 +38,7 @@ Enables stop-and-go for Subaru Global models equipped with a manual handbrake (l
 
 sunnypilot supports Pre-Global Subaru platforms that upstream openpilot treats as dashcam-only. These older model years have simplified CAN architecture and require specialized handling.
 
-Supported Pre-Global vehicles:
+Supported Pre-Global vehicles require EyeSight Driver Assistance as shown in the [compatible vehicle list](https://github.com/sunnypilot/sunnypilot/blob/master/docs/CARS.md). Outside the United States, that list also specifies EyeSight with Lane Keep Assistance.
 
 | Vehicle | Years |
 |---------|-------|
