@@ -30,4 +30,4 @@
 > | `staging` | `staging.sunnypilot.ai` | [CHANGELOG](https://github.com/sunnyhaibin/sunnypilot/blob/staging/CHANGELOG.md) |
 > | `dev` | `dev.sunnypilot.ai` | [CHANGELOG](https://github.com/sunnyhaibin/sunnypilot/blob/dev/CHANGELOG.md) |
 >
-> There is no release branch for the comma three yet. The old `*-tici` and `*-c3` branches no longer get new features.
+> A release branch for the comma three is coming soon, with `2027.001.000`. Until then, use `staging`. The old `*-tici` and `*-c3` branches no longer get new features.

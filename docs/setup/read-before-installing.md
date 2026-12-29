@@ -9,7 +9,7 @@ It is recommended to read the <u>**entire documentation**</u> before proceeding.
 
 ## Installation
 
-Please refer to the [Recommended Branches](../branches/recommended-branches.md) to find your preferred/supported branch. This guide will assume you want to install the latest `release-c3` branch.
+Please refer to the [Recommended Branches](../references/recommended-branches.md) to find your preferred/supported branch. Pick the branch listed for your device.
 
 You can install sunnypilot on your comma 3/3X using one of the following methods:
 

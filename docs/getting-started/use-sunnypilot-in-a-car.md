@@ -5,7 +5,7 @@ To use sunnypilot in a car, you need four things:
 1. **Supported Device:**
   - a comma four, available at [comma.ai/shop](https://comma.ai/shop/comma-four).
   - a comma 3X
-  - a comma three (on `staging`, there is no release for it yet)
+  - a comma three (on `staging` for now, a release is coming soon with `2027.001.000`)
 
 2. **Software:** The setup procedure for the comma four allows users to enter a URL for custom software. See https://community.sunnypilot.ai/t/recommended-branch-installations/235 for the Recommended Branch to install.
 
