@@ -39,8 +39,7 @@ If available, the panel also displays the number of segments you have contribute
 
 - **Compatible branch**: You must be running one of the following branches:
     - `staging`, `dev`, or `master`
-    - `staging-tici`, `master-tici`
-    - `release-tizi` or `release-tici`
+    - `release-tizi` or `release-mici`
 - **Weekly connectivity**: Connect to Wi-Fi with a reliable USB-C power adapter at minimum once per week.
 - **Supported vehicle**: Only vehicles officially supported in upstream openpilot qualify for model training data collection.
 
