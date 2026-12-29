@@ -13,6 +13,14 @@ Settings specific to Hyundai, Kia, and Genesis vehicles. These appear in the Veh
 
 ---
 
+## Santa Fe Hybrid with LFA2 (without HDA II)
+
+For model years 2025–27, the [maintainer's LFA2 support note](https://community.sunnypilot.ai/t/support-for-newer-vehicles-equipped-with-angle-steering-lfa2/22/751) lists the Santa Fe Hybrid with LFA2 hardware and without HDA II under `hkg-angle-steering-2025`. The previous `hkg-angle-steering-2025-hda1` branch no longer receives updates.
+
+With **Alpha Longitudinal disabled** on this branch, sunnypilot provides steering assistance and the vehicle's factory Smart Cruise Control handles speed. See the support note for branch-specific dashboard limitations and current validation status. This guidance does not apply to vehicles equipped with HDA II hardware.
+
+---
+
 ## Custom Longitudinal Tuning
 
 A row of three buttons that selects a longitudinal (speed) control tuning profile:
