@@ -27,5 +27,7 @@
 > 
 > | Branch | Installation URL | Change Logs |
 > |:---:|----|----|
-> | ~~`release-tici`~~ | ***Coming Soon*** | ***Coming Soon*** |
-> | `staging-tici` | `install.sunnypilot.ai/staging-tici` | [CHANGELOG](https://github.com/sunnyhaibin/sunnypilot/blob/staging/RELEASES.md) |
+> | `staging` | `staging.sunnypilot.ai` | [CHANGELOG](https://github.com/sunnyhaibin/sunnypilot/blob/staging/CHANGELOG.md) |
+> | `dev` | `dev.sunnypilot.ai` | [CHANGELOG](https://github.com/sunnyhaibin/sunnypilot/blob/dev/CHANGELOG.md) |
+>
+> There is no release branch for the comma three yet. The old `*-tici` and `*-c3` branches no longer get new features.
